@@ -1,8 +1,0 @@
-MAC Address	00:80:2F:19:31:31
-Configure IPv4 Address	
-DHCP or Link Local
-IPv4 Address	10.69.75.2
-Subnet Mask	255.255.255.0
-Gateway	10.69.75.4
-DNS Server	10.69.75.1
-Current Link Speed	100Mbit/Full Duplex
